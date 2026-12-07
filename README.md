@@ -26,7 +26,7 @@ Atualmente busco minha primeira oportunidade profissional como desenvolvedor, de
 ## Projetos
 
 ### Estoque System
-- Sistema web para gestão de estoque. URL: https://estoque-system-woad.vercel.app
+- Sistema web para gestão de estoque. URL: https://estoque-system-woad.vercel.app](https://estoque-system.netlify.app/
 
 ---
 ⭐ Obrigado por visitar meu perfil!
